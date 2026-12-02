@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shlok1708/leetcode---solutions/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/Shlok1708/leetcode---solutions/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shlok1708/leetcode---solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0409-longest-palindrome](https://github.com/Shlok1708/leetcode---solutions/tree/master/0409-longest-palindrome) |
 ## Dynamic Programming
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Shlok1708/leetcode---solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shlok1708/leetcode---solutions/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/Shlok1708/leetcode---solutions/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/Shlok1708/leetcode---solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Shlok1708/leetcode---solutions/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Shlok1708/leetcode---solutions/tree/master/0091-decode-ways) |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Shlok1708/leetcode---solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shlok1708/leetcode---solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/Shlok1708/leetcode---solutions/tree/master/0038-count-and-say) |
+| [0044-wildcard-matching](https://github.com/Shlok1708/leetcode---solutions/tree/master/0044-wildcard-matching) |
 | [0065-valid-number](https://github.com/Shlok1708/leetcode---solutions/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Shlok1708/leetcode---solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Shlok1708/leetcode---solutions/tree/master/0068-text-justification) |
@@ -350,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Shlok1708/leetcode---solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Shlok1708/leetcode---solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Shlok1708/leetcode---solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/Shlok1708/leetcode---solutions/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/Shlok1708/leetcode---solutions/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Shlok1708/leetcode---solutions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Shlok1708/leetcode---solutions/tree/master/0326-power-of-three) |
