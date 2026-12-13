@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Shlok1708/leetcode---solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Shlok1708/leetcode---solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Shlok1708/leetcode---solutions/tree/master/0125-valid-palindrome) |
+| [0148-sort-list](https://github.com/Shlok1708/leetcode---solutions/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Shlok1708/leetcode---solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Shlok1708/leetcode---solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Shlok1708/leetcode---solutions/tree/master/0283-move-zeroes) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Shlok1708/leetcode---solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Shlok1708/leetcode---solutions/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Shlok1708/leetcode---solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Shlok1708/leetcode---solutions/tree/master/0169-majority-element) |
 ## Sorting
 |  |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Shlok1708/leetcode---solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Shlok1708/leetcode---solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Shlok1708/leetcode---solutions/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Shlok1708/leetcode---solutions/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/Shlok1708/leetcode---solutions/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Shlok1708/leetcode---solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Shlok1708/leetcode---solutions/tree/master/0217-contains-duplicate) |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/Shlok1708/leetcode---solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Shlok1708/leetcode---solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0146-lru-cache](https://github.com/Shlok1708/leetcode---solutions/tree/master/0146-lru-cache) |
+| [0148-sort-list](https://github.com/Shlok1708/leetcode---solutions/tree/master/0148-sort-list) |
 ## Recursion
 |  |
 | ------- |
@@ -582,4 +586,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shlok1708/leetcode---solutions/tree/master/0005-longest-palindromic-substring) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Shlok1708/leetcode---solutions/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
